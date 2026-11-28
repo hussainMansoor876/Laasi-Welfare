@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { Landmark, Smartphone, Copy, Check, HandCoins, Info } from "lucide-react";
+import { Landmark, Smartphone, Copy, Check, HandCoins } from "lucide-react";
 import { useLang } from "@/lib/i18n";
-import { contact } from "@/lib/content";
+import { formsContent } from "@/lib/formsContent";
+import { DonationForm } from "@/components/forms/Forms";
 import PageHero, { SectionTitle } from "@/components/PageHero";
 
 function CopyRow({ label, value }: { label: string; value: string }) {
@@ -34,8 +35,9 @@ function CopyRow({ label, value }: { label: string; value: string }) {
 }
 
 export default function DonateView() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const d = t.donate;
+  const df = formsContent[lang].donationForm;
 
   return (
     <>
@@ -74,23 +76,11 @@ export default function DonateView() {
           </div>
         </div>
 
-        <div className="mx-auto mt-8 max-w-5xl px-4">
-          <div className="flex flex-col gap-4 rounded-xl bg-brand-light p-6 sm:flex-row sm:items-center">
-            <Info className="h-8 w-8 shrink-0 text-brand" aria-hidden />
-            <div className="flex-1">
-              <h3 className="font-semibold text-brand-dark">{d.noteTitle}</h3>
-              <p className="mt-1 text-sm text-gray-700">{d.note}</p>
-            </div>
-            <a
-              href={`https://wa.me/${contact.whatsapp}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="shrink-0 rounded-md bg-[#25D366] px-5 py-3 text-center text-sm font-semibold text-white hover:brightness-105"
-            >
-              {d.whatsappButton}
-            </a>
-          </div>
-        </div>
+      </section>
+
+      <section id="donation-form" className="mx-auto max-w-3xl scroll-mt-24 px-4 py-12 sm:py-16">
+        <SectionTitle title={df.title} subtitle={df.subtitle} />
+        <DonationForm />
       </section>
     </>
   );

@@ -36,7 +36,7 @@ export default function ProgramsView() {
         <div className="rounded-2xl bg-gold-light p-6 text-center sm:p-8 ring-1 ring-gold/40">
           <h2 className="text-2xl font-bold text-brand-dark">{p.helpTitle}</h2>
           <p className="mt-3 text-gray-700">{p.helpBody}</p>
-          <Link href="/contact" className="mt-6 inline-block rounded-md bg-brand px-6 py-3 font-semibold text-white hover:bg-brand-dark">
+          <Link href="/apply" className="mt-6 inline-block rounded-md bg-brand px-6 py-3 font-semibold text-white hover:bg-brand-dark">
             {p.helpButton}
           </Link>
         </div>

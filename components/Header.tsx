@@ -5,10 +5,12 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X, Languages } from "lucide-react";
 import { useLang } from "@/lib/i18n";
+import { formsContent } from "@/lib/formsContent";
 import Logo from "./Logo";
 
 export default function Header() {
-  const { t, toggle } = useLang();
+  const { t, toggle, lang } = useLang();
+  const fc = formsContent[lang];
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
@@ -85,6 +87,14 @@ export default function Header() {
               {l.label}
             </Link>
           ))}
+          <div className="mt-2 grid grid-cols-2 gap-2">
+            <Link href="/membership" className="rounded-md border border-brand px-3 py-3 text-center text-sm font-semibold text-brand">
+              {fc.membership.navLabel}
+            </Link>
+            <Link href="/apply" className="rounded-md border border-brand px-3 py-3 text-center text-sm font-semibold text-brand">
+              {fc.apply.navLabel}
+            </Link>
+          </div>
           <Link
             href="/donate"
             className="mt-2 block rounded-md bg-gold px-3 py-3 text-center font-semibold text-white"

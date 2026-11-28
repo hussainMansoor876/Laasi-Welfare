@@ -31,7 +31,9 @@ Open http://localhost:3000
 
 ## Pages (Phase 1)
 
-`/` Home · `/about` · `/team` · `/programs` · `/projects` · `/gallery` · `/news` · `/donate` · `/contact`
+`/` Home · `/about` · `/team` · `/programs` · `/projects` · `/gallery` · `/news` · `/membership` · `/apply` · `/donate` · `/contact`
+
+Forms (membership, help application, donation details) open WhatsApp with a pre-filled message to the number in `lib/content.ts` → `contact.whatsapp`. Form text is in `lib/formsContent.ts`.
 
 Gallery/project photos: put files in `public/images/gallery/` and set `src` / `image` in `lib/content.ts`.
 

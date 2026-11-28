@@ -146,7 +146,7 @@ export default function HomeView() {
             <Link href="/donate" className="rounded-md bg-gold px-6 py-3 font-semibold hover:brightness-110">
               {h.ctaButton}
             </Link>
-            <Link href="/contact" className="rounded-md border border-white/40 px-6 py-3 font-semibold hover:bg-white/10">
+            <Link href="/membership" className="rounded-md border border-white/40 px-6 py-3 font-semibold hover:bg-white/10">
               {h.ctaSecondary}
             </Link>
           </div>

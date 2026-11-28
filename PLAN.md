@@ -80,11 +80,12 @@ Login ke baad trust ke log khud:
 - [x] Asli logo lagana
 - [x] Mobile responsive (360px se desktop tak, English + Urdu)
 
-### Phase 2 — Forms & Data
-- [ ] Member / Volunteer registration form
-- [ ] Apply for Help form (documents upload)
-- [ ] Donation form + raseed upload
-- [ ] Supabase database connect
+### Phase 2 — Forms (WhatsApp)
+- [x] Member / Volunteer registration form (`/membership`)
+- [x] Apply for Help form (`/apply`) — documents WhatsApp chat mein attach hote hain
+- [x] Donation details form (Donate page par) — raseed WhatsApp chat mein
+- [x] Har form validate hota hai (CNIC, mobile number) aur WhatsApp par ready message khulta hai, reference number ke saath
+- [ ] (Baad mein, agar zaroorat ho) Database (Supabase) mein save karna
 
 ### Phase 3 — Admin Panel
 - [ ] Admin login

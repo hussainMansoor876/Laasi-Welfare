@@ -114,8 +114,8 @@ const en = {
       { title: "Community Welfare", body: "Clean water, masjid and graveyard maintenance, and other community projects." },
     ],
     helpTitle: "Need help?",
-    helpBody: "If you or someone you know needs support, contact us. Online application form is coming soon.",
-    helpButton: "Contact Us",
+    helpBody: "If you or someone you know needs support, fill the application form and send it to us on WhatsApp.",
+    helpButton: "Apply for Help",
   },
   projects: {
     title: "Projects & Events",
@@ -187,9 +187,6 @@ const en = {
     ],
     copy: "Copy",
     copied: "Copied!",
-    noteTitle: "After donating",
-    note: "Please send a screenshot of your receipt on WhatsApp with your name and donation type (Zakat / Sadqa / Atiya) so we can record it and send you a confirmation.",
-    whatsappButton: "Send receipt on WhatsApp",
   },
   contact: {
     title: "Contact Us",
@@ -325,8 +322,8 @@ const ur: Content = {
       { title: "سماجی بہبود", body: "صاف پانی، مسجد اور قبرستان کی دیکھ بھال اور دیگر اجتماعی منصوبے۔" },
     ],
     helpTitle: "مدد چاہیے؟",
-    helpBody: "اگر آپ یا آپ کے جاننے والے کو مدد کی ضرورت ہے تو ہم سے رابطہ کریں۔ آن لائن درخواست فارم جلد آ رہا ہے۔",
-    helpButton: "رابطہ کریں",
+    helpBody: "اگر آپ یا آپ کے جاننے والے کو مدد کی ضرورت ہے تو درخواست فارم بھر کر واٹس ایپ پر بھیجیں۔",
+    helpButton: "مدد کی درخواست",
   },
   projects: {
     title: "منصوبے اور تقریبات",
@@ -398,9 +395,6 @@ const ur: Content = {
     ],
     copy: "کاپی",
     copied: "کاپی ہو گیا!",
-    noteTitle: "عطیہ دینے کے بعد",
-    note: "براہِ کرم رسید کا اسکرین شاٹ اپنے نام اور عطیہ کی قسم (زکوٰۃ / صدقہ / عطیہ) کے ساتھ واٹس ایپ پر بھیجیں تاکہ ہم ریکارڈ کر کے آپ کو تصدیق بھیج سکیں۔",
-    whatsappButton: "واٹس ایپ پر رسید بھیجیں",
   },
   contact: {
     title: "رابطہ کریں",

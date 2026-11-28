@@ -3,11 +3,13 @@
 import Link from "next/link";
 import { Phone, Mail, MapPin, Facebook, Youtube } from "lucide-react";
 import { useLang } from "@/lib/i18n";
+import { formsContent } from "@/lib/formsContent";
 import { contact } from "@/lib/content";
 import Logo from "./Logo";
 
 export default function Footer() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
+  const fc = formsContent[lang];
   const links = [
     { href: "/about", label: t.nav.about },
     { href: "/team", label: t.nav.team },
@@ -15,6 +17,8 @@ export default function Footer() {
     { href: "/projects", label: t.nav.projects },
     { href: "/gallery", label: t.nav.gallery },
     { href: "/news", label: t.nav.news },
+    { href: "/membership", label: fc.membership.navLabel },
+    { href: "/apply", label: fc.apply.navLabel },
     { href: "/donate", label: t.nav.donate },
     { href: "/contact", label: t.nav.contact },
   ];
