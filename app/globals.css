@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0f6b3e;
+  --color-brand-dark: #0a4a2b;
+  --color-brand-light: #e7f4ec;
+  --color-gold: #c9a227;
+  --color-gold-light: #f7efd2;
+  --color-ink: #1c2b23;
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-urdu: var(--font-nastaliq), serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+}
+
+html[lang="ur"] body {
+  font-family: var(--font-urdu);
+  line-height: 2.1;
+}
+
+html[lang="ur"] h1,
+html[lang="ur"] h2,
+html[lang="ur"] h3 {
+  line-height: 1.9;
+}
+
+/* Keep numbers, emails and account numbers left-to-right inside Urdu text */
+.ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: var(--font-sans);
+}
+
+/* Dot pattern drawn as an overlay so it doesn't replace gradient backgrounds */
+.pattern-bg {
+  position: relative;
+  isolation: isolate;
+}
+.pattern-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+}

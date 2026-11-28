@@ -66,11 +66,11 @@ Login ke baad trust ke log khud:
 ## 5. Kaam ke Phases (Timeline)
 
 ### Phase 1 — Basic Website (pehle hafte)
-- [ ] Project setup (Next.js + Tailwind), Urdu/English support
-- [ ] Header, Footer, WhatsApp button
-- [ ] Home, About, Union/Team, Programs, Donate, Contact pages
-- [ ] Faisal Umar ki photo aur paigham
-- [ ] Mobile responsive testing
+- [x] Project setup (Next.js + Tailwind), Urdu/English support
+- [x] Header, Footer, WhatsApp button
+- [x] Home, About, Union/Team, Programs, Donate, Contact pages
+- [x] Faisal Umar ki photo aur paigham
+- [x] Mobile responsive testing
 - [ ] Vercel par deploy
 
 ### Phase 2 — Forms & Data
@@ -97,7 +97,7 @@ Login ke baad trust ke log khud:
 
 Website shuru karne ke liye ye cheezein bhej dein:
 
-1. **Naam ki spelling:** "Lasi" ya "Laasi"? (repo mein "Laasi" hai) — Urdu mein naam kaise likha jaye?
+1. **Naam ki spelling:** "Lasi" ✅ — Urdu mein naam kaise likha jaye?
 2. **Logo** (agar hai)
 3. **Slogan / tagline** (misal: "Khidmat-e-Khalq Hamara Mission")
 4. **Sadar ka paigham** — Faisal Umar ki taraf se 3-4 lines
