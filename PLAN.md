@@ -73,6 +73,12 @@ Login ke baad trust ke log khud:
 - [x] Mobile responsive testing
 - [ ] Vercel par deploy
 
+### Phase 1.5 — Extra Pages
+- [x] Projects / Events page
+- [x] Gallery page (placeholder photos)
+- [x] News / Announcements page
+- [ ] Asli logo lagana
+
 ### Phase 2 — Forms & Data
 - [ ] Member / Volunteer registration form
 - [ ] Apply for Help form (documents upload)

@@ -6,6 +6,8 @@ import { ArrowRight, Quote } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { SectionTitle } from "@/components/PageHero";
 import { programIcons } from "@/components/programIcons";
+import ProjectCard from "@/components/ProjectCard";
+import { projectMeta } from "@/lib/content";
 
 export default function HomeView() {
   const { t } = useLang();
@@ -102,6 +104,26 @@ export default function HomeView() {
               <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden />
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* Latest projects */}
+      <section className="mx-auto max-w-6xl px-4 py-20">
+        <SectionTitle title={h.latestTitle} subtitle={h.latestSubtitle} />
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {projectMeta
+            .map((m, i) => ({ m, i }))
+            .sort((a, b) => b.m.date.localeCompare(a.m.date))
+            .slice(0, 3)
+            .map(({ i }) => (
+              <ProjectCard key={i} index={i} />
+            ))}
+        </div>
+        <div className="mt-10 text-center">
+          <Link href="/projects" className="inline-flex items-center gap-2 font-semibold text-brand hover:underline">
+            {h.allProjects}
+            <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden />
+          </Link>
         </div>
       </section>
 

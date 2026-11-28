@@ -19,6 +19,9 @@ export default function Header() {
     { href: "/about", label: t.nav.about },
     { href: "/team", label: t.nav.team },
     { href: "/programs", label: t.nav.programs },
+    { href: "/projects", label: t.nav.projects },
+    { href: "/gallery", label: t.nav.gallery },
+    { href: "/news", label: t.nav.news },
     { href: "/donate", label: t.nav.donate },
     { href: "/contact", label: t.nav.contact },
   ];
@@ -30,12 +33,12 @@ export default function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <Logo />
 
-        <nav className="hidden items-center gap-1 lg:flex">
-          {links.map((l) => (
+        <nav className="hidden items-center gap-0.5 xl:flex">
+          {links.filter((l) => l.href !== "/donate").map((l) => (
             <Link
               key={l.href}
               href={l.href}
-              className={`rounded-md px-3 py-2 text-sm font-medium transition-colors ${
+              className={`rounded-md px-2.5 py-2 text-sm font-medium transition-colors ${
                 isActive(l.href) ? "bg-brand-light text-brand" : "text-gray-700 hover:text-brand"
               }`}
             >
@@ -60,7 +63,7 @@ export default function Header() {
           </Link>
           <button
             onClick={() => setOpen((o) => !o)}
-            className="rounded-md p-2 text-gray-700 lg:hidden"
+            className="rounded-md p-2 text-gray-700 xl:hidden"
             aria-label={t.nav.menu}
             aria-expanded={open}
           >
@@ -70,7 +73,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-gray-100 bg-white px-4 pb-4 lg:hidden">
+        <nav className="border-t border-gray-100 bg-white px-4 pb-4 xl:hidden">
           {links.map((l) => (
             <Link
               key={l.href}

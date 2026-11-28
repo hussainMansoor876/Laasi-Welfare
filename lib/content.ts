@@ -20,6 +20,9 @@ const en = {
     about: "About Us",
     team: "Union / Team",
     programs: "Our Work",
+    projects: "Projects",
+    gallery: "Gallery",
+    news: "News",
     donate: "Donate",
     contact: "Contact",
     donateNow: "Donate Now",
@@ -50,6 +53,9 @@ const en = {
     programsTitle: "Our Work",
     programsSubtitle: "Main areas where the trust serves the community",
     viewAll: "View all programs",
+    latestTitle: "Latest Projects",
+    latestSubtitle: "Recent work done by the trust",
+    allProjects: "View all projects",
     ctaTitle: "Your small help can bring a big change",
     ctaBody:
       "Give your Zakat, Sadqa or Atiya to the trust and help a family in need today.",
@@ -111,6 +117,53 @@ const en = {
     helpBody: "If you or someone you know needs support, contact us. Online application form is coming soon.",
     helpButton: "Contact Us",
   },
+  projects: {
+    title: "Projects & Events",
+    subtitle: "A record of the trust's work in the community",
+    all: "All",
+    categories: {
+      ration: "Ration",
+      medical: "Medical",
+      education: "Education",
+      marriage: "Marriage",
+      relief: "Relief",
+      community: "Community",
+    },
+    beneficiaries: "Beneficiaries",
+    photoSoon: "Photos coming soon",
+    items: [
+      { title: "Ramadan Ration Drive 2026", location: "Trust Office & nearby areas", body: "Ration packs with flour, rice, oil, sugar, pulses and dates were delivered to deserving families before Ramadan." },
+      { title: "Free Medical Camp", location: "Community Hall", body: "Doctors provided free check-ups, medicines and lab tests. Patients needing further treatment were referred with trust support." },
+      { title: "Scholarship Distribution", location: "Trust Office", body: "Scholarships, books and uniforms were given to talented and deserving students from matric to university level." },
+      { title: "Flood Relief Operation", location: "Affected villages", body: "Tents, cooked food, clean water and medicines were provided to families affected by heavy rains and floods." },
+      { title: "Water Filtration Plant", location: "Main Mohalla", body: "A water filtration plant was installed to provide clean drinking water to the whole neighbourhood." },
+      { title: "Marriage Support Program", location: "Various areas", body: "Families were helped with essential dowry items and wedding expenses for their daughters." },
+    ],
+  },
+  gallery: {
+    title: "Gallery",
+    subtitle: "Moments from our work and events",
+    all: "All",
+    close: "Close",
+    placeholderNote: "Real photos will be added soon. These are placeholders.",
+  },
+  news: {
+    title: "News & Announcements",
+    subtitle: "Latest updates, meetings and upcoming events",
+    upcoming: "Upcoming",
+    types: {
+      announcement: "Announcement",
+      meeting: "Meeting",
+      event: "Event",
+    },
+    items: [
+      { title: "Winter Clothing Drive", body: "The trust will distribute warm clothes, blankets and quilts to deserving families. Donations of new or clean used warm clothes are welcome at the trust office." },
+      { title: "General Body Meeting", body: "All members are invited to the annual general body meeting at the trust office. The yearly report and accounts will be presented." },
+      { title: "Membership Drive Opened", body: "Membership for the year 2027 is now open. Community members can contact the office or WhatsApp to register." },
+      { title: "New Union Cabinet Announced", body: "Faisal Umar has been elected as Union Sadar along with a new cabinet. The new team has pledged to expand the trust's welfare programs." },
+      { title: "Independence Day Celebration", body: "The trust organized a flag hoisting ceremony and distributed sweets and gifts to children of the community." },
+    ],
+  },
   donate: {
     title: "Donate",
     subtitle: "Your donation reaches those who need it most",
@@ -141,8 +194,8 @@ const en = {
   contact: {
     title: "Contact Us",
     subtitle: "We'd love to hear from you",
-    addressLabel: "Office Address",
-    address: "Office address to be added",
+    addressLabel: "Registered Address",
+    address: "Model Colony",
     phoneLabel: "Phone",
     emailLabel: "Email",
     whatsappLabel: "WhatsApp",
@@ -181,6 +234,9 @@ const ur: Content = {
     about: "ہمارے بارے میں",
     team: "یونین / ٹیم",
     programs: "ہمارا کام",
+    projects: "منصوبے",
+    gallery: "گیلری",
+    news: "خبریں",
     donate: "عطیہ",
     contact: "رابطہ",
     donateNow: "عطیہ دیں",
@@ -211,6 +267,9 @@ const ur: Content = {
     programsTitle: "ہمارا کام",
     programsSubtitle: "وہ شعبے جن میں ٹرسٹ برادری کی خدمت کر رہا ہے",
     viewAll: "تمام پروگرام دیکھیں",
+    latestTitle: "حالیہ منصوبے",
+    latestSubtitle: "ٹرسٹ کے حالیہ کام",
+    allProjects: "تمام منصوبے دیکھیں",
     ctaTitle: "آپ کی چھوٹی سی مدد بڑی تبدیلی لا سکتی ہے",
     ctaBody: "اپنی زکوٰۃ، صدقہ یا عطیہ ٹرسٹ کو دیں اور آج ہی کسی ضرورت مند خاندان کی مدد کریں۔",
     ctaButton: "عطیہ دیں",
@@ -269,6 +328,53 @@ const ur: Content = {
     helpBody: "اگر آپ یا آپ کے جاننے والے کو مدد کی ضرورت ہے تو ہم سے رابطہ کریں۔ آن لائن درخواست فارم جلد آ رہا ہے۔",
     helpButton: "رابطہ کریں",
   },
+  projects: {
+    title: "منصوبے اور تقریبات",
+    subtitle: "برادری میں ٹرسٹ کے کام کا ریکارڈ",
+    all: "سب",
+    categories: {
+      ration: "راشن",
+      medical: "طبی",
+      education: "تعلیم",
+      marriage: "شادی",
+      relief: "امداد",
+      community: "سماجی",
+    },
+    beneficiaries: "مستفید افراد",
+    photoSoon: "تصاویر جلد شامل ہوں گی",
+    items: [
+      { title: "رمضان راشن مہم 2026", location: "ٹرسٹ آفس اور قریبی علاقے", body: "رمضان سے پہلے مستحق خاندانوں کو آٹا، چاول، گھی، چینی، دالیں اور کھجوریں پر مشتمل راشن پیک پہنچائے گئے۔" },
+      { title: "مفت میڈیکل کیمپ", location: "کمیونٹی ہال", body: "ڈاکٹروں نے مفت معائنہ کیا، ادویات اور لیبارٹری ٹیسٹ فراہم کیے گئے۔ مزید علاج کے مریضوں کو ٹرسٹ کے تعاون سے ریفر کیا گیا۔" },
+      { title: "وظائف کی تقسیم", location: "ٹرسٹ آفس", body: "میٹرک سے یونیورسٹی تک کے ہونہار اور مستحق طلبہ کو وظائف، کتابیں اور یونیفارم دیے گئے۔" },
+      { title: "سیلاب ریلیف آپریشن", location: "متاثرہ دیہات", body: "شدید بارشوں اور سیلاب سے متاثرہ خاندانوں کو خیمے، پکا ہوا کھانا، صاف پانی اور ادویات فراہم کی گئیں۔" },
+      { title: "واٹر فلٹریشن پلانٹ", location: "مین محلہ", body: "پورے محلے کو صاف پینے کا پانی فراہم کرنے کے لیے واٹر فلٹریشن پلانٹ نصب کیا گیا۔" },
+      { title: "شادی امدادی پروگرام", location: "مختلف علاقے", body: "خاندانوں کی بیٹیوں کی شادی کے اخراجات اور جہیز کے ضروری سامان میں مدد کی گئی۔" },
+    ],
+  },
+  gallery: {
+    title: "گیلری",
+    subtitle: "ہمارے کام اور تقریبات کی جھلکیاں",
+    all: "سب",
+    close: "بند کریں",
+    placeholderNote: "اصل تصاویر جلد شامل کی جائیں گی۔ یہ عارضی تصاویر ہیں۔",
+  },
+  news: {
+    title: "خبریں اور اعلانات",
+    subtitle: "تازہ ترین معلومات، اجلاس اور آنے والی تقریبات",
+    upcoming: "آنے والی",
+    types: {
+      announcement: "اعلان",
+      meeting: "اجلاس",
+      event: "تقریب",
+    },
+    items: [
+      { title: "سرمائی کپڑوں کی مہم", body: "ٹرسٹ مستحق خاندانوں میں گرم کپڑے، کمبل اور رضائیاں تقسیم کرے گا۔ نئے یا صاف استعمال شدہ گرم کپڑے ٹرسٹ آفس میں جمع کروائے جا سکتے ہیں۔" },
+      { title: "جنرل باڈی اجلاس", body: "تمام ممبران کو ٹرسٹ آفس میں سالانہ جنرل باڈی اجلاس میں شرکت کی دعوت دی جاتی ہے۔ سالانہ رپورٹ اور حسابات پیش کیے جائیں گے۔" },
+      { title: "ممبرشپ مہم کا آغاز", body: "سال 2027 کی ممبرشپ کا آغاز ہو گیا ہے۔ برادری کے افراد رجسٹریشن کے لیے دفتر یا واٹس ایپ پر رابطہ کریں۔" },
+      { title: "نئی یونین کابینہ کا اعلان", body: "فیصل عمر نئی کابینہ کے ساتھ یونین صدر منتخب ہو گئے ہیں۔ نئی ٹیم نے ٹرسٹ کے فلاحی پروگراموں کو وسعت دینے کا عزم کیا ہے۔" },
+      { title: "یومِ آزادی کی تقریب", body: "ٹرسٹ نے پرچم کشائی کی تقریب منعقد کی اور برادری کے بچوں میں مٹھائیاں اور تحائف تقسیم کیے۔" },
+    ],
+  },
   donate: {
     title: "عطیہ",
     subtitle: "آپ کا عطیہ سب سے زیادہ ضرورت مند تک پہنچتا ہے",
@@ -299,8 +405,8 @@ const ur: Content = {
   contact: {
     title: "رابطہ کریں",
     subtitle: "ہم آپ سے سننا چاہیں گے",
-    addressLabel: "دفتر کا پتہ",
-    address: "دفتر کا پتہ شامل کیا جائے گا",
+    addressLabel: "رجسٹرڈ پتہ",
+    address: "ماڈل کالونی",
     phoneLabel: "فون",
     emailLabel: "ای میل",
     whatsappLabel: "واٹس ایپ",
@@ -327,3 +433,33 @@ const ur: Content = {
 
 export const content = { en, ur };
 export type Lang = keyof typeof content;
+
+// Non-translated data, aligned by index with the text arrays above.
+export type Category = "ration" | "medical" | "education" | "marriage" | "relief" | "community";
+
+export const projectMeta: { date: string; category: Category; beneficiaries: string; image?: string }[] = [
+  { date: "2026-03-10", category: "ration", beneficiaries: "300+" },
+  { date: "2026-01-18", category: "medical", beneficiaries: "450+" },
+  { date: "2025-12-06", category: "education", beneficiaries: "40" },
+  { date: "2025-09-12", category: "relief", beneficiaries: "180+" },
+  { date: "2025-06-08", category: "community", beneficiaries: "600+" },
+  { date: "2025-04-19", category: "marriage", beneficiaries: "12" },
+];
+
+// Gallery: each photo belongs to a project (caption = project title).
+// Add `src: "/images/gallery/xyz.jpg"` once real photos are available.
+export const galleryItems: { project: number; src?: string }[] = [
+  { project: 0 }, { project: 1 }, { project: 2 }, { project: 0 },
+  { project: 3 }, { project: 4 }, { project: 1 }, { project: 5 },
+  { project: 3 }, { project: 2 }, { project: 4 }, { project: 5 },
+];
+
+export type NewsType = "announcement" | "meeting" | "event";
+
+export const newsMeta: { date: string; type: NewsType }[] = [
+  { date: "2026-12-20", type: "event" },
+  { date: "2026-12-14", type: "meeting" },
+  { date: "2026-11-10", type: "announcement" },
+  { date: "2026-10-02", type: "announcement" },
+  { date: "2026-08-14", type: "event" },
+];

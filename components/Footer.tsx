@@ -12,6 +12,9 @@ export default function Footer() {
     { href: "/about", label: t.nav.about },
     { href: "/team", label: t.nav.team },
     { href: "/programs", label: t.nav.programs },
+    { href: "/projects", label: t.nav.projects },
+    { href: "/gallery", label: t.nav.gallery },
+    { href: "/news", label: t.nav.news },
     { href: "/donate", label: t.nav.donate },
     { href: "/contact", label: t.nav.contact },
   ];
