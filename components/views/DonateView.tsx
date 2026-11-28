@@ -20,7 +20,7 @@ function CopyRow({ label, value }: { label: string; value: string }) {
     <div className="flex items-center justify-between gap-3 border-b border-gray-100 py-3 last:border-0">
       <div className="min-w-0">
         <div className="text-xs text-gray-500">{label}</div>
-        <div className="ltr break-all font-semibold text-gray-800">{value}</div>
+        <div className="ltr font-semibold [overflow-wrap:anywhere] text-gray-800">{value}</div>
       </div>
       <button
         onClick={copy}
@@ -41,7 +41,7 @@ export default function DonateView() {
     <>
       <PageHero title={d.title} subtitle={d.subtitle} />
 
-      <section className="mx-auto max-w-6xl px-4 py-16">
+      <section className="mx-auto max-w-6xl px-4 py-12 sm:py-16">
         <SectionTitle title={d.typesTitle} />
         <div className="grid gap-6 md:grid-cols-3">
           {d.types.map((ty) => (
@@ -54,7 +54,7 @@ export default function DonateView() {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-16">
+      <section className="bg-gray-50 py-12 sm:py-16">
         <div className="mx-auto grid max-w-5xl gap-6 px-4 md:grid-cols-2">
           <div className="rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-100">
             <h3 className="mb-2 flex items-center gap-2 text-lg font-semibold text-brand-dark">

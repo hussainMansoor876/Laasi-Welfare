@@ -30,15 +30,15 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-gray-100 bg-white/95 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-        <Logo />
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5">
+        <Logo compact />
 
         <nav className="hidden items-center gap-0.5 xl:flex">
           {links.filter((l) => l.href !== "/donate").map((l) => (
             <Link
               key={l.href}
               href={l.href}
-              className={`rounded-md px-2.5 py-2 text-sm font-medium transition-colors ${
+              className={`whitespace-nowrap rounded-md px-2.5 py-2 text-sm font-medium transition-colors ${
                 isActive(l.href) ? "bg-brand-light text-brand" : "text-gray-700 hover:text-brand"
               }`}
             >
@@ -47,17 +47,17 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <button
             onClick={toggle}
-            className="flex items-center gap-1 rounded-md border border-gray-200 px-3 py-2 text-sm font-medium text-gray-700 hover:border-brand hover:text-brand"
+            className="flex items-center gap-1 whitespace-nowrap rounded-md border border-gray-200 px-2.5 py-2 text-sm font-medium text-gray-700 hover:border-brand hover:text-brand"
           >
             <Languages className="h-4 w-4" aria-hidden />
             {t.nav.switchLang}
           </button>
           <Link
             href="/donate"
-            className="hidden rounded-md bg-gold px-4 py-2 text-sm font-semibold text-white hover:brightness-110 sm:inline-block"
+            className="hidden whitespace-nowrap rounded-md bg-gold px-4 py-2 text-sm font-semibold text-white hover:brightness-110 sm:inline-block"
           >
             {t.nav.donateNow}
           </Link>
@@ -73,7 +73,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-gray-100 bg-white px-4 pb-4 xl:hidden">
+        <nav className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-gray-100 bg-white px-4 pb-4 xl:hidden">
           {links.map((l) => (
             <Link
               key={l.href}

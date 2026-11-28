@@ -33,7 +33,7 @@ export default function ContactView() {
     <>
       <PageHero title={c.title} subtitle={c.subtitle} />
 
-      <section className="mx-auto grid max-w-6xl gap-10 px-4 py-16 lg:grid-cols-2">
+      <section className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:py-16 lg:grid-cols-2">
         <div className="space-y-4">
           {info.map(({ Icon, label, value, href, ltr }) => (
             <div key={label} className="flex items-start gap-4 rounded-xl border border-gray-100 p-5">
@@ -61,7 +61,7 @@ export default function ContactView() {
           </div>
         </div>
 
-        <form onSubmit={submit} className="h-fit space-y-4 rounded-2xl bg-white p-8 shadow-lg ring-1 ring-gray-100">
+        <form onSubmit={submit} className="h-fit space-y-4 rounded-2xl bg-white p-5 shadow-lg sm:p-8 ring-1 ring-gray-100">
           <h2 className="text-2xl font-bold text-brand-dark">{c.formTitle}</h2>
           <p className="text-sm text-gray-500">{c.formNote}</p>
           <input

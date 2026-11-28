@@ -14,7 +14,7 @@ export default function AboutView() {
     <>
       <PageHero title={a.title} subtitle={a.subtitle} />
 
-      <section className="mx-auto max-w-4xl px-4 py-16">
+      <section className="mx-auto max-w-4xl px-4 py-12 sm:py-16">
         <SectionTitle title={a.historyTitle} />
         <div className="space-y-4 text-lg text-gray-700">
           {a.history.map((p, i) => (
@@ -29,7 +29,7 @@ export default function AboutView() {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-16">
+      <section className="bg-gray-50 py-12 sm:py-16">
         <div className="mx-auto grid max-w-5xl gap-6 px-4 md:grid-cols-2">
           {[
             { Icon: Target, title: a.missionTitle, body: a.mission },
@@ -46,7 +46,7 @@ export default function AboutView() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-16">
+      <section className="mx-auto max-w-6xl px-4 py-12 sm:py-16">
         <SectionTitle title={a.valuesTitle} />
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {a.values.map((v, i) => {

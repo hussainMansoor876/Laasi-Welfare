@@ -13,12 +13,12 @@ export default function ProgramsView() {
     <>
       <PageHero title={p.title} subtitle={p.subtitle} />
 
-      <section className="mx-auto max-w-6xl px-4 py-16">
+      <section className="mx-auto max-w-6xl px-4 py-12 sm:py-16">
         <div className="grid gap-6 md:grid-cols-2">
           {p.items.map((item, i) => {
             const Icon = programIcons[i];
             return (
-              <div key={item.title} className="flex gap-5 rounded-xl border border-gray-100 p-6 shadow-sm">
+              <div key={item.title} className="flex gap-4 rounded-xl border border-gray-100 p-5 shadow-sm sm:gap-5 sm:p-6">
                 <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-brand text-white">
                   <Icon className="h-7 w-7" aria-hidden />
                 </span>
@@ -32,8 +32,8 @@ export default function ProgramsView() {
         </div>
       </section>
 
-      <section className="mx-auto mb-16 max-w-4xl px-4">
-        <div className="rounded-2xl bg-gold-light p-8 text-center ring-1 ring-gold/40">
+      <section className="mx-auto mb-12 max-w-4xl sm:mb-16 px-4">
+        <div className="rounded-2xl bg-gold-light p-6 text-center sm:p-8 ring-1 ring-gold/40">
           <h2 className="text-2xl font-bold text-brand-dark">{p.helpTitle}</h2>
           <p className="mt-3 text-gray-700">{p.helpBody}</p>
           <Link href="/contact" className="mt-6 inline-block rounded-md bg-brand px-6 py-3 font-semibold text-white hover:bg-brand-dark">

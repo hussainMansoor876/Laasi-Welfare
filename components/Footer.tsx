@@ -21,7 +21,7 @@ export default function Footer() {
 
   return (
     <footer className="bg-brand-dark text-white/80">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-3">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:py-12 md:grid-cols-3 md:gap-10">
         <div>
           <Logo light />
           <p className="mt-4 text-sm">{t.footer.about}</p>
@@ -29,7 +29,7 @@ export default function Footer() {
 
         <div>
           <h3 className="mb-4 font-semibold text-white">{t.footer.quickLinks}</h3>
-          <ul className="space-y-2 text-sm">
+          <ul className="grid grid-cols-2 gap-x-6 gap-y-2 text-sm md:grid-cols-1">
             {links.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="hover:text-gold">
@@ -71,7 +71,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="border-t border-white/10 py-4 text-center text-xs">
+      <div className="border-t border-white/10 px-4 py-4 pb-20 text-center text-xs sm:pb-4">
         © {new Date().getFullYear()} {t.brand.name}. {t.footer.rights}
       </div>
     </footer>

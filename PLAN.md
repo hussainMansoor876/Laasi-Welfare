@@ -77,7 +77,8 @@ Login ke baad trust ke log khud:
 - [x] Projects / Events page
 - [x] Gallery page (placeholder photos)
 - [x] News / Announcements page
-- [ ] Asli logo lagana
+- [x] Asli logo lagana
+- [x] Mobile responsive (360px se desktop tak, English + Urdu)
 
 ### Phase 2 — Forms & Data
 - [ ] Member / Volunteer registration form

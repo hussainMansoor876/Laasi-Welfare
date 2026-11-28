@@ -27,7 +27,7 @@ export default function NewsView() {
   return (
     <>
       <PageHero title={n.title} subtitle={n.subtitle} />
-      <section className="mx-auto max-w-4xl px-4 py-16">
+      <section className="mx-auto max-w-4xl px-4 py-12 sm:py-16">
         <ol className="relative space-y-6 border-s-2 border-brand-light ps-6 sm:ps-8">
           {items.map((m) => {
             const Icon = typeIcons[m.type];

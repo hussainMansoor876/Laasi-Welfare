@@ -22,7 +22,7 @@ export default function ProjectsView() {
   return (
     <>
       <PageHero title={p.title} subtitle={p.subtitle} />
-      <section className="mx-auto max-w-6xl px-4 py-16">
+      <section className="mx-auto max-w-6xl px-4 py-12 sm:py-16">
         <CategoryFilter
           categories={categories}
           labels={p.categories}

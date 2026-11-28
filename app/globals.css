@@ -31,6 +31,22 @@ html[lang="ur"] h3 {
   line-height: 1.9;
 }
 
+/* Nastaliq needs a slightly bigger size to stay readable */
+html[lang="ur"] {
+  --text-xs: 0.8rem;
+  --text-sm: 0.95rem;
+  /* Nastaliq has tall ascenders/descenders: give every size more line height */
+  --text-xs--line-height: 2.1;
+  --text-sm--line-height: 2.1;
+  --text-base--line-height: 2.1;
+  --text-lg--line-height: 2.1;
+  --text-xl--line-height: 2;
+  --text-2xl--line-height: 1.9;
+  --text-3xl--line-height: 1.8;
+  --text-4xl--line-height: 1.7;
+  --text-5xl--line-height: 1.7;
+}
+
 /* Keep numbers, emails and account numbers left-to-right inside Urdu text */
 .ltr {
   direction: ltr;
